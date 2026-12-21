@@ -1,0 +1,343 @@
+﻿--- PROGRAMMA NUMERO 1 ---
+
+ TESTO NUMERO 1 
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 0 - 500
+  Grandezza voc 281
+  TTR 0.562
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 500 - 1000
+  Grandezza voc 468
+  TTR 0.468
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 1000 - 1500
+  Grandezza voc 604
+  TTR 0.4026666666666667
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 1500 - 2000
+  Grandezza voc 737
+  TTR 0.3685
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 2000 - 2500
+  Grandezza voc 834
+  TTR 0.3336
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 2500 - 3000
+  Grandezza voc 926
+  TTR 0.30866666666666664
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 3000 - 3500
+  Grandezza voc 1007
+  TTR 0.2877142857142857
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 3500 - 4000
+  Grandezza voc 1109
+  TTR 0.27725
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 4000 - 4500
+  Grandezza voc 1191
+  TTR 0.26466666666666666
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 4500 - 5000
+  Grandezza voc 1298
+  TTR 0.2596
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 5000 - 5500
+  Grandezza voc 1360
+  TTR 0.24727272727272728
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 5500 - 6000
+  Grandezza voc 1432
+  TTR 0.23866666666666667
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 6000 - 6500
+  Grandezza voc 1505
+  TTR 0.23153846153846153
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 6500 - 7000
+  Grandezza voc 1553
+  TTR 0.22185714285714286
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 7000 - 7500
+  Grandezza voc 1606
+  TTR 0.21413333333333334
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 7500 - 8000
+  Grandezza voc 1661
+  TTR 0.207625
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 8000 - 8500
+  Grandezza voc 1741
+  TTR 0.2048235294117647
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 8500 - 9000
+  Grandezza voc 1807
+  TTR 0.20077777777777778
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 9000 - 9500
+  Grandezza voc 1879
+  TTR 0.19778947368421052
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 9500 - 10000
+  Grandezza voc 1906
+  TTR 0.19821131447587353
+
+
+
+TESTO NUMERO 2
+
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 0 - 500
+  Grandezza voc 278
+  TTR 0.556
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 500 - 1000
+  Grandezza voc 459
+  TTR 0.459
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 1000 - 1500
+  Grandezza voc 608
+  TTR 0.4053333333333333
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 1500 - 2000
+  Grandezza voc 712
+  TTR 0.356
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 2000 - 2500
+  Grandezza voc 835
+  TTR 0.334
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 2500 - 3000
+  Grandezza voc 952
+  TTR 0.31733333333333336
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 3000 - 3500
+  Grandezza voc 1078
+  TTR 0.308
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 3500 - 4000
+  Grandezza voc 1197
+  TTR 0.29925
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 4000 - 4500
+  Grandezza voc 1300
+  TTR 0.28888888888888886
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 4500 - 5000
+  Grandezza voc 1406
+  TTR 0.2812
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 5000 - 5500
+  Grandezza voc 1507
+  TTR 0.274
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 5500 - 6000
+  Grandezza voc 1612
+  TTR 0.26866666666666666
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 6000 - 6500
+  Grandezza voc 1675
+  TTR 0.25769230769230766
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 6500 - 7000
+  Grandezza voc 1724
+  TTR 0.24628571428571427
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 7000 - 7500
+  Grandezza voc 1806
+  TTR 0.2408
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 7500 - 8000
+  Grandezza voc 1884
+  TTR 0.2355
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 8000 - 8500
+  Grandezza voc 1977
+  TTR 0.23258823529411765
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 8500 - 9000
+  Grandezza voc 2079
+  TTR 0.231
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 9000 - 9500
+  Grandezza voc 2170
+  TTR 0.22842105263157894
+
+
+  LUNGHEZZA DEL VOCABOLARIO E TTR 
+
+  Incremento di cinquecento 9500 - 10000
+  Grandezza voc 2172
+  TTR 0.2284632376143894
+
+  NUMERO DELLE FRASI  
+  Il numero di FRASI nel file1.txt sono 344
+  Il numero di FRASI nel file2.txt sono 501
+
+  NUMERO DEI TOKEN  
+  Il numero dei TOKEN  nel file1.txt sono 9627
+  Il numero dei TOKEN  nel file2.txt sono 9524
+
+  LUNGHEZZA MEDIA DELLE FRASI IN TERMINI DI TOKEN E DEI TOKEN IN TERMINI DI CARATTERE 
+  La lunghezza Media delle FRASI e dei TOKEN del file1.txt è di: 5.186594813068373 e 27.953488372093023
+  La lunghezza Media delle FRASI e dei TOKEN del file1.txt è di: 4.278090223764509 e 18.976047904191617
+
+  Il NUMERO DI HAPAX SUI PRIMI MILLE TOKEN 
+  Il numero di Hapax sui primi 1000 token del file1.txt è di: 535
+  Il numero di Hapax sui primi 1000 token del file2.txt è di: 600
+
+   LA PERCENTUALE DELLE PAROLE PIENE E DELLE PAROLE FUNZIONALI
+
+  PAROLE PIENE file1.txt
+  1 --> La distribuzione in percentuale degli AGGETTIVI in  file1.txt è di 5.0171392957307575 %
+
+  2 --> La distribuzione in percentuale dei SOSTANTIVI in  file1.txt è di 37.95574945465877 % 
+
+  3 --> La distribuzione in percentuale dei VERBI in  file1.txt è di 11.02108652747481 % 
+
+  4 --> La distribuzione in percentuale degli AVVERBI in  file1.txt è di 4.300405110626363 % 
+
+  PAROLE FUNZIONALI file1.txt
+  5 --> La distribuzione in percentuale degli ARTICOLI in  file1.txt è di 9.213669886776774 %
+
+  6 --> La distribuzione in percentuale delle CONGIUNZIONI in  file1.txt è di 16.827672172016204 %
+
+  7 --> La distribuzione in percentuale delle PREPOSIZIONI in  file1.txt è di 14.27235899033967 %
+
+  8 --> La distribuzione in percentuale dei PRONOMI in  file1.txt è di 0.6128596655240469 %
+
+  PAROLE PIENE file2.txt
+  1 --> La distribuzione in percentuale degli AGGETTIVI in  file2.txt è di 3.8324233515329693 %
+ 
+  2 --> La distribuzione in percentuale dei SOSTANTIVI in  file2.txt è di 24.832003359932802 %
+ 
+  3 --> La distribuzione in percentuale dei VERBI in  file2.txt è di 12.631247375052498 %
+ 
+  4 --> La distribuzione in percentuale degli AVVERBI in  file2.txt è di 6.184376312473751 %
+ 
+ PAROLE FUNZIONALI file2.txt
+  5 --> La distribuzione in percentuale degli ARTICOLI in  file2.txt è di 9.943301133977322 %
+ 
+  6 --> La distribuzione in percentuale degli CONGIUNZIONI in  file2.txt è di 11.381772364552708 %
+ 
+  7 --> La distribuzione in percentuale delle PREPOSIZIONI in  file2.txt è di 14.038219235615287 %
+ 
+  8 --> La distribuzione in percentuale dei PRONOMI in  file2.txt è di 0.5984880302393952 %
+

@@ -1,0 +1,71 @@
+﻿--- PROGRAMMA NUMERO 2 ---
+
+Le 10 PoS PIÙ FREQUENTI CON e SENZA PUNTEGGIATURA DEL file1.txt
+
+  Le 10 PoS più frequenti senza la punteggiatura nel file1.txt sono: [('IN', 1317), ('NN', 1196), ('NNP', 982), ('NNS', 939), ('DT', 877), ('JJ', 658), ('VBD', 383), ('VBN', 368), ('CD', 317), ('RB', 297)]
+
+  Le 10 PoS più frequenti considerando anche la punteggiatura  nel file1.txt sono: [('IN', 1317), ('NN', 1196), ('NNP', 982), ('NNS', 939), ('DT', 877), ('JJ', 658), ('VBD', 383), ('VBN', 368), ('.', 344), (',', 339)]
+
+Le 10 PoS più frequenti CON e SENZA PUNTEGGIATURA DEL file2.txt
+
+  Le 10 PoS più frequenti senza la punteggiatura nel file2.txt sono: [('NN', 1209), ('IN', 1021), ('DT', 948), ('VBD', 604), ('JJ', 542), ('PRP', 517), ('RB', 497), ('NNS', 425), ('VB', 264), ('CC', 256)]
+
+  Le 10 PoS più frequenti considerando anche la punteggiatura  nel file2.txt sono: [('NN', 1209), ('IN', 1021), ('DT', 948), ('VBD', 604), (',', 573), ('JJ', 542), ('PRP', 517), ('RB', 497), ('.', 494), ('NNS', 425)]
+
+
+I 10 BIGRAMMI DI PoS PIÙ FREQUENTI
+
+  I 10 bigrammi di PoS più frquenti senza la punteggiatura nel file1.txt sono [(('IN', 'DT'), 393), (('DT', 'NN'), 368), (('NN', 'IN'), 304), (('NNP', 'NNP'), 281), (('IN', 'NNP'), 264), (('NNS', 'IN'), 263), (('JJ', 'NN'), 239), (('JJ', 'NNS'), 203), (('DT', 'JJ'), 179), (('VBN', 'IN'), 169)]
+
+  I 10 bigrammi di PoS più frquenti con la punteggiatura nel file1.txt sono [(('IN', 'DT'), 393), (('DT', 'NN'), 368), (('NN', 'IN'), 304), (('NNP', 'NNP'), 281), (('IN', 'NNP'), 264), (('NNS', 'IN'), 263), (('JJ', 'NN'), 239), (('JJ', 'NNS'), 203), (('DT', 'JJ'), 179), (('VBN', 'IN'), 169)]
+
+  I 10 bigrammi di PoS più frquenti senza la punteggiatura nel file2.txt sono [(('DT', 'NN'), 520), (('IN', 'DT'), 418), (('NN', 'IN'), 293), (('JJ', 'NN'), 246), (('DT', 'JJ'), 233), (('PRP', 'VBD'), 186), (('NN', 'VBD'), 122), (('NNS', 'IN'), 111), (('TO', 'VB'), 111), (('JJ', 'NNS'), 109)]
+
+  I 10 bigrammi di PoS più frquenti con la punteggiatura nel file2.txt sono [(('DT', 'NN'), 520), (('IN', 'DT'), 418), (('NN', 'IN'), 293), (('JJ', 'NN'), 246), (('DT', 'JJ'), 233), (('PRP', 'VBD'), 186), (('NN', 'VBD'), 122), (('NNS', 'IN'), 111), (('TO', 'VB'), 111), (('JJ', 'NNS'), 109)]
+
+
+I 10 TRIGRAMMI DI PoS PIÙ FREQUENTI
+
+  I 10 trigrammi di PoS più frquenti senza la punteggiatura nel file1.txt sono [(('IN', 'DT', 'NN'), 157), (('DT', 'JJ', 'NN'), 126), (('DT', 'NN', 'IN'), 111), (('NN', 'IN', 'DT'), 96), (('IN', 'DT', 'JJ'), 87), (('NNP', 'IN', 'NNP'), 86), (('IN', 'DT', 'NNP'), 78), (('NNS', 'IN', 'DT'), 78), (('NNP', 'NNP', 'IN'), 76), (('NNP', 'NNP', 'NNP'), 75)]
+
+  I 10 trigrammi di PoS più frquenti con la punteggiatura nel file1.txt sono [(('IN', 'DT', 'NN'), 157), (('DT', 'JJ', 'NN'), 126), (('DT', 'NN', 'IN'), 111), (('NN', 'IN', 'DT'), 96), (('IN', 'DT', 'JJ'), 87), (('NNP', 'IN', 'NNP'), 86), (('IN', 'DT', 'NNP'), 78), (('NNS', 'IN', 'DT'), 78), (('NNP', 'NNP', 'IN'), 76), (('NNP', 'NNP', 'NNP'), 75)]
+
+  I 10 trigrammi di PoS più frquenti senza la punteggiatura nel file2.txt sono [(('IN', 'DT', 'NN'), 230), (('DT', 'NN', 'IN'), 156), (('DT', 'JJ', 'NN'), 156), (('NN', 'IN', 'DT'), 135), (('IN', 'DT', 'JJ'), 101), (('JJ', 'NN', 'IN'), 61), (('DT', 'NN', 'VBD'), 57), (('NNS', 'IN', 'DT'), 47), (('IN', 'DT', 'NNS'), 44), (('VBD', 'DT', 'NN'), 43)]
+
+  I 10 trigrammi di PoS più frquenti con la punteggiatura nel file2.txt sono [(('IN', 'DT', 'NN'), 230), (('DT', 'NN', 'IN'), 156), (('DT', 'JJ', 'NN'), 156), (('NN', 'IN', 'DT'), 135), (('IN', 'DT', 'JJ'), 101), (('JJ', 'NN', 'IN'), 61), (('DT', 'NN', 'VBD'), 57), (('NNS', 'IN', 'DT'), 47), (('IN', 'DT', 'NNS'), 44), (('VBD', 'DT', 'NN'), 43)]
+
+
+  I 20 AGGETTIVI ed i 20 AVVERBI PIÙ FREQUENTI
+
+  I 20 aggettivi più frequenti  in file1.txt sono [('effective', 27), ('more', 24), ('viral', 21), ('other', 20), ('SARS-CoV-2', 18), ('second', 16), ('first', 15), ('immune', 14), ('new', 13), ('positive', 11), ('unvaccinated', 10), ('higher', 10), ('s', 8), ('variant', 8), ('similar', 7), ('high', 7), ('pandemic', 7), ('likely', 7), ('single', 6), ('infected', 6)]
+
+  I 20 aggettivi più frequenti  in file2.txt sono [('dead', 17), ('old', 17), ('little', 16), ('other', 13), ('more', 8), ('same', 7), ('few', 7), ('small', 7), ('possible', 7), ('first', 7), ('red', 6), ('much', 6), ('black', 5), ('sick', 5), ('local', 5), ('blue', 5), ('only', 5), ('good', 5), ('last', 5), ('busy', 4)]
+
+
+  I 20 avverbi più frequenti  in file1.txt sono [('not', 45), ('also', 29), ('yet', 26), ('more', 24), ('first', 17), ('higher', 10), ('only', 10), ('nearly', 8), ('highly', 7), ('previously', 7), ('closely', 7), ('then', 6), ('even', 6), ('older', 6), ('as', 5), ('least', 5), ('highest', 5), ('now', 5), ('widely', 5), ('earlier', 5)]
+
+  I 20 avverbi più frequenti  in file2.txt sono [("n't", 47), ('then', 22), ('not', 21), ('very', 17), ('so', 15), ('now', 15), ('always', 15), ('only', 11), ('too', 10), ('quite', 9), ('just', 9), ('still', 8), ('more', 8), ('well', 8), ('even', 7), ('again', 7), ('there', 7), ('once', 7), ('up', 7), ('far', 6)]
+
+ I 15 NOMI PROPRI DI PERSONA PIÙ FREQUENTI (ordinati per frequenza)
+
+  I 15 Nomi Propri di persona del file1.txt ordinati per frequenza sono: [('Moderna', 6), ('Pfizer', 6), ('Sputnik', 4), ('David', 3), ('SputnikV', 3), ('Kevin', 2), ('Chan', 2), ('ChanSchool', 2), ('Paul', 2), ('Disease', 2), ('DiseaseControl', 2), ('Scott', 2), ('Novavax', 2), ('Tulio', 2), ('Oliveira', 2)]
+ 
+  I 15 Nomi Propri di persona del file2.txt ordinati per frequenza sono: [('Rieux', 41), ('Cottard', 17), ('Tarrou', 11), ('Grand', 8), ('Richard', 8), ('Michel', 6), ('Camps', 4), ('Father', 3), ('FatherPaneloux', 3), ('Anyhow', 3), ('Joseph', 2), ('JosephGrand', 2), ('True', 2), ('Mme', 2), ('MmeMichel', 2)]
+
+
+  I 20 bigrammi con:
+  frequenza massima del file1.txt sono [((('second', 'JJ'), ('dose', 'NN')), 7), ((('SARS-CoV-2', 'JJ'), ('variants', 'NNS')), 6), ((('single', 'JJ'), ('dose', 'NN')), 5), ((('second', 'JJ'), ('wave', 'NN')), 5), ((('health-care', 'JJ'), ('workers', 'NNS')), 5), ((('other', 'JJ'), ('variants', 'NNS')), 5), ((('immune', 'JJ'), ('response', 'NN')), 5), ((('first', 'JJ'), ('wave', 'NN')), 4), ((('clinical', 'JJ'), ('trials', 'NNS')), 4), ((('SARS-CoV-2', 'JJ'), ('infection', 'NN')), 3), ((('viral', 'JJ'), ('protein', 'NN')), 3), ((('new', 'JJ'), ('variant', 'NN')), 3), ((('infected', 'JJ'), ('people', 'NNS')), 3), ((('higher', 'JJR'), ('risk', 'NN')), 3), ((('severe', 'JJ'), ('COVID-19', 'NNP')), 3), ((('immune', 'JJ'), ('responses', 'NNS')), 2), ((('SARS-', 'JJ'), ('CoV-2', 'NNP')), 2), ((('mRNA-based', 'JJ'), ('vaccine', 'NN')), 2), ((('SARS-CoV-2', 'JJ'), ('variant', 'NN')), 2), ((('second', 'JJ'), ('shot', 'NN')), 2)]
+
+  mentre del file2.txt sono [((('old', 'JJ'), ('man', 'NN')), 8), ((('sick', 'JJ'), ('man', 'NN')), 5), ((('little', 'JJ'), ('town', 'NN')), 3), ((('red', 'JJ'), ('chalk', 'NN')), 3), ((('few', 'JJ'), ('days', 'NNS')), 3), ((('dead', 'JJ'), ('rats', 'NNS')), 3), ((('little', 'JJ'), ('man', 'NN')), 2), ((('other', 'JJ'), ('things', 'NNS')), 2), ((('early', 'JJ'), ('days', 'NNS')), 2), ((('other', 'JJ'), ('side', 'NN')), 2), ((('dead', 'JJ'), ('rat', 'NN')), 2), ((('dead', 'JJ'), ('man', 'NN')), 2), ((('same', 'JJ'), ('day', 'NN')), 1), ((('second', 'JJ'), ('time', 'NN')), 1), ((('long', 'JJ'), ('time', 'NN')), 1), ((('possible', 'JJ'), ('way', 'NN')), 1), ((('first', 'JJ'), ('thing', 'NN')), 1), ((('first', 'JJ'), ('period', 'NN')), 1), ((('other', 'JJ'), ('people', 'NNS')), 1), ((('small', 'JJ'), ('side', 'NN')), 1)]
+
+
+  I 20 bigrammi con:
+  probabilità condizionata massima del file1.txt sono [((('single', 'JJ'), ('dose', 'NN')), 0.8333333333333334), ((('health-care', 'JJ'), ('workers', 'NNS')), 0.7142857142857143), ((('clinical', 'JJ'), ('trials', 'NNS')), 0.6666666666666666), ((('severe', 'JJ'), ('COVID-19', 'NNP')), 0.6), ((('mRNA-based', 'JJ'), ('vaccine', 'NN')), 0.5), ((('fast-spreading', 'JJ'), ('variant', 'NN')), 0.5), ((('close', 'JJ'), ('contact', 'NN')), 0.5), ((('second', 'JJ'), ('dose', 'NN')), 0.3888888888888889), ((('most', 'JJS'), ('people', 'NNS')), 0.3333333333333333), ((('clinical', 'JJ'), ('trial', 'NN')), 0.3333333333333333), ((('higher', 'JJR'), ('risk', 'NN')), 0.3), ((('second', 'JJ'), ('wave', 'NN')), 0.2777777777777778), ((('few', 'JJ'), ('participants', 'NNS')), 0.25), ((('original', 'JJ'), ('virus', 'NN')), 0.25), ((('mild', 'JJ'), ('—', 'NNS')), 0.25), ((('original', 'JJ'), ('form', 'NN')), 0.25), ((('modified', 'JJ'), ('version', 'NN')), 0.25), ((('other', 'JJ'), ('variants', 'NNS')), 0.25), ((('mRNA-based', 'JJ'), ('vaccines', 'NNS')), 0.25), ((('further', 'JJ'), ('transmission', 'NN')), 0.25)]
+
+  mentre del file2.txt sono [((('sick', 'JJ'), ('man', 'NN')), 1.0), ((('early', 'JJ'), ('days', 'NNS')), 0.5), ((('red', 'JJ'), ('chalk', 'NN')), 0.5), ((('old', 'JJ'), ('man', 'NN')), 0.47058823529411764), ((('few', 'JJ'), ('days', 'NNS')), 0.42857142857142855), ((('serious', 'JJ'), ('danger', 'NN')), 0.25), ((('most', 'JJS'), ('people', 'NNS')), 0.25), ((('second', 'JJ'), ('day', 'NN')), 0.25), ((('such', 'JJ'), ('anyhow', 'NN')), 0.25), ((('second', 'JJ'), ('patient', 'NN')), 0.25), ((('second', 'JJ'), ('time', 'NN')), 0.25), ((('good', 'JJ'), ('night', 'NN')), 0.2), ((('last', 'JJ'), ('thing', 'NN')), 0.2), ((('good', 'JJ'), ('part', 'NN')), 0.2), ((('dead', 'JJ'), ('rats', 'NNS')), 0.17647058823529413), ((('little', 'JJ'), ('town', 'NN')), 0.16666666666666666), ((('other', 'JJ'), ('things', 'NNS')), 0.15384615384615385), ((('other', 'JJ'), ('side', 'NN')), 0.15384615384615385), ((('same', 'JJ'), ('day', 'NN')), 0.14285714285714285), ((('blue', 'JJ'), ('sky', 'NN')), 0.14285714285714285)]
+
+
+  I 20 bigrammi con:
+  forza associativa massima del file1.txt sono [((('more', 'JJR'), ('people', 'NNS')), 1.0916698283123918)]
+
+  mentre del file2.txt sono [((('old', 'JJ'), ('patient', 'NN')), 6.542349103131894)]
